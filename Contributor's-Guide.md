@@ -8,11 +8,12 @@ To quote from [Let's Open's Ways of Contributing](https://github.com/LetsOpen/gu
 
 >So don't be afraid of where to start. Just get started!
 
-So to get started:
+To get started:
 
-* Check through the [list of open source projects](https://github.com/devcenter-square/beginner-guide/wiki/Project List) and their current status
-* Go through the `README.md` on the repo for the project you want to contribute to
+* Check through and pick from the [list of open source projects](https://github.com/devcenter-square/beginner-guide/wiki/Project List) and their current status
+* Go through the `README.md` and the `CONTRIBUTING.md` files on the repo for the project you want to contribute to
 * Look out specifically for the To Do sections for features you can contribute to in the `README.md`
-* [Join us on Slack](https://devcenter-square-slack.herokuapp.com/) to engage in the discussions around that project
+* Also check the issues page for any unresolved issue and the project page to see if there any active projects with TODOs, ongoing for that repo
+* [Join DC Square on Slack](https://devcenter-square-slack.herokuapp.com/) to engage in the discussions around that project
 * Introduce yourself in the Welcome Meet & Greet Channel
 * Feel free to mention or call on `sprime` the Community Manager if you have any questions.

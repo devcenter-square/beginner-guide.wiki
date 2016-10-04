@@ -13,4 +13,4 @@ And so:
 * YELLOW - For miscellaneous tasks or groups (_Code DRYing, folder re-structure, type of contributors..._)  
 * PURPLE - For feedback related issues (_Requires further conversation to figure out the action steps_)   
 
-Most of the text and the inspiration for this guide is from this post -> <https://robinpowered.com/blog/best-practice-system-for-organizing-and-tagging-github-issues/>.
+Most of the text and the inspiration for this guide is from this post 👉 👇  <https://robinpowered.com/blog/best-practice-system-for-organizing-and-tagging-github-issues/>.

@@ -15,5 +15,4 @@ To get started:
 * Look out specifically for the To Do sections for features you can contribute to in the `README.md`
 * Also check the issues page for any unresolved issue and the project page to see if there any active projects with TODOs, ongoing for that repo
 * [Join DC Square on Slack](https://devcenter-square-slack.herokuapp.com/) to engage in the discussions around that project
-* Introduce yourself in the Welcome Meet & Greet Channel
-* Feel free to mention or call on `sprime` the Community Manager if you have any questions.
+** See the [Newbie's Guide to DC Square's Slackverse](https://github.com/devcenter-square/beginner-guide/wiki/A-Newbie's-Guide-to-the-DC-Square-Slack-Channels)

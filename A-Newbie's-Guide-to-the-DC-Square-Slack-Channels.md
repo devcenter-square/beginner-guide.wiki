@@ -1,4 +1,4 @@
-Welcome to DC Square Slackverse
+Welcome to DC Square's Slackverse
 
 To join the Slackverse, click [here](https://devcenter-square-slack.herokuapp.com/).
 

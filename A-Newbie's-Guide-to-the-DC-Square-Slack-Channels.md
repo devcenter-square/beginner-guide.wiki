@@ -2,7 +2,7 @@ Welcome to DC Square's Slackverse
 
 To join the Slackverse, click [here](https://devcenter-square-slack.herokuapp.com/).
 
-Once in, introduce yourself, let's get to know you (a little summary will do), your preferred linguas, tools and what not in [#welcome-meet-nd-greet](https://devcenter-square.slack.com/messages/welcome-meet-nd-greet/).
+Once in, say "Hello World", introduce yourself--let's get to know you (a little summary will do), your preferred linguas, tools and what not in [#welcome-meet-nd-greet](https://devcenter-square.slack.com/messages/welcome-meet-nd-greet/).
 
 While chatting or interacting in DC Square Slackverse, please be courteous, friendly and accommodating. If you need a set of words to go by, you can follow these two rules as quoted from Richard Maybury's book _[Whatever Happened to Justice](http://www.chaostan.com/books-5justice.html)_
 > 1. Do all you have agreed to do

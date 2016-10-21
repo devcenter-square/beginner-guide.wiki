@@ -38,6 +38,6 @@ Each room or channels' purpose has been defined, and so please use the channels 
 
 Only use the global mentions (@channel, @everyone, and @here) for genuine channel or everyone related questions or announcements.
 
-If you have any issues, you can DM or mention any of the team admins [@akinfals](https://devcenter-square.slack.com/team/akinfals) [@timigod](https://devcenter-square.slack.com/team/timigod) [@fathermerry](https://devcenter-square.slack.com/team/fathermerry) [@seun](https://devcenter-square.slack.com/team/seun) and [@sprime](https://devcenter-square.slack.com/team/sprime).
+If you have any issues, you can DM or mention either [@akinfals](https://devcenter-square.slack.com/team/akinfals) or [@sprime](https://devcenter-square.slack.com/team/sprime).
 
 Its nice to have you here, and don't forget to contribute 🙂 ❤️ 

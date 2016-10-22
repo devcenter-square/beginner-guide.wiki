@@ -43,4 +43,4 @@ _We are creating a user interface for SquareDex, the contributions management hu
 ## States & Cities (_v2 under development_)
 _We created a simple dump for states and cities in Nigeria. Get data as JSON, XML or via an endpoint_
 
-[Docs](https://devcenter-square.github.io/states-and-cities) - [Repo](https://github.com/devcenter-square/states-cities) - (To Dos)[https://github.com/devcenter-square/states-cities]
+[Docs](https://devcenter-square.github.io/states-and-cities) - [Repo](https://github.com/devcenter-square/states-cities) - [To Dos](https://github.com/devcenter-square/states-cities/issues)

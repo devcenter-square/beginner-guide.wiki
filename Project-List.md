@@ -10,10 +10,15 @@ _We created an angular directive for exporting and downloading JSON data into a 
 
 [Docs](https://devcenter-square.github.io/angular-export) - [Repo](https://github.com/devcenter-square/angular-export) - [To Dos](https://github.com/devcenter-square/angular-export/issues)
 
-## Beginner Guide (_under development_)
-_We are creating a beginner's guide to DC Square_
+## Beginner Guide (_live_)
+_We created a beginner's guide to DC Square_
 
 [Docs](https://github.com/devcenter-square/beginner-guide/wiki) - [Repo](https://github.com/devcenter-square/beginner-guide) - [To Dos](https://github.com/devcenter-square/beginner-guide/issues)
+
+## Coding101 (_under development_)
+_We are creating a guide for people who want to learn how to code_
+
+_This project is still in its early stages, so join the Slackverse and go to #coding101 to join the discussion. Be sure to check the pinned items to know what has happened._
 
 ## Disease Info API (_beta release_)
 _We created a scrapper app to get information about diseases from Health Organizations - WHO, CDC et al._

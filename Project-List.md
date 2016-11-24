@@ -18,7 +18,7 @@ _We created a beginner's guide to DC Square_
 ## Coding101 (_under development_)
 _We are creating a guide for people who want to learn how to code_
 
-_This project is still in its early stages, so [join the Slackverse](http://bit.ly/dcs-slack) and go to [#coding101](https://devcenter-square.slack.com/messages/coding101/) to join the discussion. Be sure to check the [pinned items](https://devcenter-square.slack.com/messages/coding101/details/) to know what has happened._
+_This project is still in its early stages, so [join the chatverse](http://bit.ly/dcs-slack) and go to [#coding101](https://devcenter-square.slack.com/messages/coding101/) to join the discussion. Be sure to check the [pinned items](https://devcenter-square.slack.com/messages/coding101/details/) to know what has happened._
 
 ## Disease Info API (_beta release_)
 _We created a scrapper app to get information about diseases from Health Organizations - WHO, CDC et al._

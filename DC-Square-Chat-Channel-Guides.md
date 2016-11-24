@@ -2,7 +2,7 @@ Welcome to DC-Square's chatverse.
 
 We are currently using Slack for discussions around our projects. To join the Slackverse, click [here](https://devcenter-square-slack.herokuapp.com/).
 
-Once in, introduce yourself--let's get to know you, your preferred linguas, tools and what not in [#welcome-meet-nd-greet](https://devcenter-square.slack.com/messages/welcome-meet-nd-greet/), a little summary will do.
+Once in, introduce yourself--let's get to know you, your preferred linguas, tools and what not--in the [#welcome-meet-nd-greet](https://devcenter-square.slack.com/messages/welcome-meet-nd-greet/) channel, a little summary will do.
 
 While chatting or interacting in DC-Square Slackverse, please be courteous, friendly and accommodating. If you need a set of words to go by, you can follow these two rules as quoted from Richard Maybury's book _[Whatever Happened to Justice](http://www.chaostan.com/books-5justice.html)_
 > 1. Do all you have agreed to do
@@ -40,8 +40,8 @@ Each room or channels' purpose has been defined--by the channel creator, and so 
 | [#ui_ux](https://devcenter-square.slack.com/messages/ui-ux/)                                 | For designers and the colorfully right-minded.                                                                                                                                                                        |
 | [#welcome-meet-nd-greet](https://devcenter-square.slack.com/messages/welcome-meet-nd-greet/) | For introductions and documentations.                                                                                                                                                                                 |
 
-Only use the global mentions (@channel, @everyone, and @here) for genuine channel or everyone related questions or announcements.
+Only use the global mentions (@channel, @everyone, and @here) for genuine channel or everyone related questions or announcements. The global mentions have been switched off for now.
 
-If you have any issues, you can DM or mention either [@akinfals](https://devcenter-square.slack.com/team/akinfals) or [@sprime](https://devcenter-square.slack.com/team/sprime).
+If you have any issues, you can DM or mention either [@akinfals](https://devcenter-square.slack.com/messages/@akinfals/) or [@sprime](https://devcenter-square.slack.com/messages/@sprime).
 
 Its nice to have you here, and don't forget to contribute 🙂 ❤️ 

@@ -10,7 +10,7 @@ While chatting or interacting in DC Square Slackverse, please be courteous, frie
 
 And something extra; _"Do to others what you would like done to you."_
 
-These are very simple but yet very effective rules, as you will see when you abide by them.
+These are very simple but yet very effective guides, as you will see when you abide by them.
 
 We left the ability to create channels open for any member, and so if you create a channel, the responsibility to keep it active is yours. Inactivity will lead to that channel being archived.
 
@@ -30,6 +30,7 @@ Each room or channels' purpose has been defined--by the channel creator, and so 
 | [#gigs](https://devcenter-square.slack.com/messages/gigs/)                                   | For announcements and discussions of paid gigs, jobs and the likes.                                                                                                                                                                       |
 | [#github-activity](https://devcenter-square.slack.com/messages/github-activity/)             | Integration with GitHub to see activity on various DC Square repos.                                                                                                                                                         |
 | [#good-read](https://devcenter-square.slack.com/messages/good-read/)                         | For discussions on and sharing articles you found interesting.                                                                                                                                                        |
+| [#ios](https://devcenter-square.slack.com/messages/ios/)                         | For everything iOS and a home for enthusiastic Cocoa Touch developers.                                                                                                                                                        |
 | [#lagos_flag_redesign](https://devcenter-square.slack.com/messages/lagos-flag-redesign/)     | For discussions around the redesign of the current flag of Lagos city                                                                                                                                                |
 | [#open-source-ideas](https://devcenter-square.slack.com/messages/open-source-ideas/)         | For sharing ideas on stuff that would benefit the society or improve on already completed projects. All ideas and projects shared here should be open source.                                                                                                                 |
 | [#random](https://devcenter-square.slack.com/messages/random/)                               | A place for non-work-related flimflam, faffing, hodge-podge or jibber-jabber you'd prefer to keep out of more focused work-related channels.                                                                         |

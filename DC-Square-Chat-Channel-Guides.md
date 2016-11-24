@@ -1,6 +1,6 @@
-Welcome to DC-Square's chatverse.
+Welcome to DC-Square's Chatverse.
 
-We are currently using Slack for discussions around our projects. To join the Slackverse, click [here](https://devcenter-square-slack.herokuapp.com/).
+We are currently using Slack for discussions around our projects. Please read through this guide, before [joining our Slackverse](https://devcenter-square-slack.herokuapp.com/).
 
 Once in, introduce yourself--let's get to know you, your preferred linguas, tools and what not--in the [#welcome-meet-nd-greet](https://devcenter-square.slack.com/messages/welcome-meet-nd-greet/) channel, a little summary will do.
 

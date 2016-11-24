@@ -10,7 +10,7 @@ _We created an angular directive for exporting and downloading JSON data into a 
 
 [Docs](https://devcenter-square.github.io/angular-export) - [Repo](https://github.com/devcenter-square/angular-export) - [To Dos](https://github.com/devcenter-square/angular-export/issues)
 
-## Beginner Guide (_live_) | _Documentation_
+## Beginner Guide (_live_) | _Documentation using Markdown_
 _We created a beginner's guide to DC Square_
 
 [Docs](https://github.com/devcenter-square/beginner-guide/wiki) - [Repo](https://github.com/devcenter-square/beginner-guide) - [To Dos](https://github.com/devcenter-square/beginner-guide/issues)
@@ -25,7 +25,7 @@ _We created a scrapper app to get information about diseases from Health Organiz
 
 [Docs](https://devcenter-square.github.io/disease-info) - [Repo](https://github.com/devcenter-square/disease-info) - [To Dos](https://github.com/devcenter-square/disease-info/issues)
 
-## Disease Info PWA (_beta release_) | _AngularJS_
+## Disease Info PWA (_beta release_) | _AngularJS PWA_
 _We created an Angular PWA to display the scrapped data gotten by the Disease Info scrapper from Health Organizations sites like WHO, CDC et al._
 
 [Docs](https://devcenter-square.github.io/disease-info-ui) - [Repo](https://github.com/devcenter-square/disease-info-ui) - [To Dos](https://github.com/devcenter-square/disease-info-ui/issues)

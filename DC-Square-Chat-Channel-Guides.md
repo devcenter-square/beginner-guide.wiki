@@ -42,6 +42,6 @@ Each room or channels' purpose has been defined--by the channel creator, and so 
 
 Only use the global mentions (@channel, @everyone, and @here) for genuine channel or everyone related questions or announcements. The global mentions have been switched off for now.
 
-If you have any issues, you can DM or mention either [@akinfals](https://devcenter-square.slack.com/messages/@akinfals/) or [@sprime](https://devcenter-square.slack.com/messages/@sprime).
+If you have any issues, you can DM or mention [@sprime](https://devcenter-square.slack.com/messages/@sprime).
 
 Its nice to have you here, and don't forget to contribute 🙂 ❤️ 

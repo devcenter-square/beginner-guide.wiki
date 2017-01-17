@@ -1,4 +1,4 @@
-Welcome to DC-Square's Chatverse.
+Welcome to Square's Chatverse.
 
 We are currently using Slack for discussions around our projects. Please read through this guide, before [joining our Slackverse](https://devcenter-square-slack.herokuapp.com/).
 

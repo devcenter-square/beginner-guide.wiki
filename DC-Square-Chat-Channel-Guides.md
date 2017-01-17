@@ -12,8 +12,6 @@ And something extra; _"Do to others what you would like done to you."_
 
 These are very simple but yet very effective guides, as you will see when you abide by them.
 
-We left the ability to create channels open for any member, and so if you create a channel, the responsibility to keep it active is yours. Inactivity will lead to that channel being archived.
-
 Each room or channels' purpose has been defined--by the channel creator, and so please use the channels accordingly. If you post or use any channel wrongly, the message will be deleted and the individual maybe suspended.
 
 | Channel Name                                                                                 | Channel Purpose                                                                                                                                                                                                      |

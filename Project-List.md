@@ -13,7 +13,7 @@ _We created a beginner's guide to DC Square_
 ## Coding101 (_under development_) | _JavaScript_
 _We are creating a guide for people who want to learn how to code_
 
-[Docs](https://docs.google.com/spreadsheets/d/15KrBUoqomYHbMs353HKTB5XQ58U3Jm4A9EbXhN3kaNI/edit?usp=sharing) - [Repo](https://github.com/devcenter-square/coding101) - [To Dos](https://github.com/devcenter-square/disease-info/issues)
+[Docs](https://docs.google.com/spreadsheets/d/15KrBUoqomYHbMs353HKTB5XQ58U3Jm4A9EbXhN3kaNI/edit?usp=sharing) - [Repo](https://github.com/devcenter-square/coding101) - To Dos
 
 ## Disease Info API (_beta release_) | _Ruby on Rails_
 _We created a scrapper app to get information about diseases from Health Organizations - WHO, CDC et al._

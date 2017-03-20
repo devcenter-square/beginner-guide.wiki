@@ -8,12 +8,12 @@ These projects are open source projects, and are built and maintained by the com
 
 You are welcome to [join us](https://devcenter-square-slack.herokuapp.com) in Slack.
 
-## But first note these guidelines:
+## But first note these guidelines
 * Please be nice and friendly, do address or treat other members in a manner in which you will want to be treated.
 * **NO CROSS POSTING**: Do not post the same message in 2 different channels. If you do, you will be asked to delete one or both messages will be deleted.
 * Do check what a channel is used for before posting there, as you will be asked to repost if you post in the wrong channel.
 
-## Do not post:
+## Do not post
 * Sexually explicit content or otherwise content banned in your country
 * Tips or links to downloading someone else’s copyrighted content for free
 * Someone else’s content. Always post your own content. If you like something you saw elsewhere, please just link to it. 
@@ -21,7 +21,7 @@ You are welcome to [join us](https://devcenter-square-slack.herokuapp.com) in Sl
 * Personal Attacks. Personal attacks will not be tolerated
 * Discrimination and Abuse posts. Attacks on a person’s tribe, religion, gender, sexual orientation or any other affiliation will not be tolerated. You will be banned immediately.
 
-## When you join:
+## When you join
 * Do introduce yourself in [#welcome-meet-nd-greet](https://devcenter-square.slack.com/messages/#welcome-meet-nd-greet), so we get to know you, your skillset and any other goodies you came with.
 * Check out the purpose of the channels you have been added to, so you know where to say what you want to say.
 * Also check out the list of channels below, so you know where else you will like to join.

@@ -1,10 +1,10 @@
 Welcome to Square's Guide!
 
-This is a set of guidelines arranged to help anyone better understand how to be a part of Square by Devcenter.
+This is a set of guidelines, arranged to help anyone better understand, how to be a part of Square by Devcenter.
 
-Square by Devcenter is all about creating a community of like-minded individuals and pushing innovation through collaboration on world class projects. It was created for sharing ideas, personal experiences, work processes, fostering interactions and of course solving problems. These projects are open source projects, and are built and maintained by the community for the community. [Devcenter](https://devcenter.co) is not liable for any downtime or breakage that results in the use of any of these projects.
+Square by Devcenter, is all about creating a community of like-minded individuals, and pushing innovation through collaboration on world class projects. These projects are mostly open source projects, and are built and maintained by the community for the community. [Devcenter](https://devcenter.co) is not liable for any downtime or breakage that results in the use of any of these projects.
 
-The community usually talks about the projects, answers questions and discuss all things development and design on Slack, you are welcome to [join us](https://devcenter-square-slack.herokuapp.com).
+The community usually talks about the projects, discuss problems and all things development and design on Slack, you are welcome to [join us](https://devcenter-square-slack.herokuapp.com).
 
 Before you join please read the guidelines below.
 

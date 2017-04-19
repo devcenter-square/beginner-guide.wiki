@@ -8,7 +8,7 @@ The community usually talks about the projects, answers questions and discuss al
 
 Before you join please read the guidelines below.
 
-##Guidelines
+## Guidelines
 * Please be nice and friendly, do address or treat other members in a manner in which you will want to be treated.
 * **NO CROSS POSTING**: Do not post the same message in 2 different channels. If you do, you will be asked to delete one or both messages will be deleted.
 * Do check what a channel is used for before posting there, as you will be asked to repost if you post in the wrong channel.

@@ -64,4 +64,4 @@ Also read through the [Contributing to Projects](https://github.com/devcenter-sq
 * [#states_cities](https://devcenter-square.slack.com/messages/states_cities)  - For discussions around the States & Cities API. Get data as JSON using the REST API.
 * [#stuff-i-created-wrote](https://devcenter-square.slack.com/messages/stuff-i-created-wrote)  - For those of us who write and create stuff, let's see and enjoy your writings and creations.
 * [#ui_ux](https://devcenter-square.slack.com/messages/ui_ux)  - For designers and the colorfully right-minded.
-* [#welcome-meet-nd-greet](https://devcenter-square.slack.com/messages/welcome-meet-nd-greet]  - For introductions and documentations.
+* [#welcome-meet-nd-greet](https://devcenter-square.slack.com/messages/welcome-meet-nd-greet)  - For introductions and documentations.

@@ -43,9 +43,11 @@ Also read through the [Contributing to Projects](https://github.com/devcenter-sq
 * [#android](https://devcenter-square.slack.com/android)  - For everything Android (side eye Java). Ionic don’t come. React stay away. HTML and CSS or even Xamarin, we shoot on sight!
 * [#auto-testing](https://devcenter-square.slack.com/messages/auto-testing)  - For testing of integrations into Square's Slackverse.
 * [#coding101](https://devcenter-square.slack.com/messages/coding101)  - For collaborations on a creating a guide which would help people learn how to code.
+* [#design](https://devcenter-square.slack.com/messages/design)  - For designers and the colorfully right-minded.
 * [#dev](https://devcenter-square.slack.com/messages/dev)  - For discussions and questions around languages without a specific channel.
-* [#disease-info](https://devcenter-square.slack.com/messages/disease-info)  - For discussions around the Disease Info API and PWA.
 * [#devops](https://devcenter-square.slack.com/messages/devops)  - For everything server admin, continuous integration, performance monitoring and the likes.
+* [#disease-info](https://devcenter-square.slack.com/messages/disease-info)  - For discussions around the Disease Info API and PWA.
+* [#events-announcements](https://devcenter-square.slack.com/messages/events-announcements) - For sharing events and messages you want the team to be aware off.
 * [#found-learnt-today](https://devcenter-square.slack.com/messages/found-learnt-today)  - For all the interesting tech related links, posts, stories and the likes you found today, and what you learnt from them.
 * [#general](https://devcenter-square.slack.com/messages/general)  - This channel is for team-wide communication and announcements, that concern the whole team, and not just a some members of the team.
 * [#gigs](https://devcenter-square.slack.com/messages/gigs)  - For announcements and discussions of paid gigs, jobs and the likes.
@@ -63,5 +65,4 @@ Also read through the [Contributing to Projects](https://github.com/devcenter-sq
 * [#squaredex](https://devcenter-square.slack.com/messages/squaredex)  - For discussions on the SquareDEX project, Square's open source point ranking system.
 * [#states_cities](https://devcenter-square.slack.com/messages/states_cities)  - For discussions around the States & Cities API. Get data as JSON using the REST API.
 * [#stuff-i-created-wrote](https://devcenter-square.slack.com/messages/stuff-i-created-wrote)  - For those of us who write and create stuff, let's see and enjoy your writings and creations.
-* [#ui_ux](https://devcenter-square.slack.com/messages/ui_ux)  - For designers and the colorfully right-minded.
 * [#welcome-meet-nd-greet](https://devcenter-square.slack.com/messages/welcome-meet-nd-greet)  - For introductions and documentations.

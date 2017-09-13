@@ -12,7 +12,9 @@ And something extra; _"Do to others what you would like done to you."_
 
 These are very simple but yet very effective guides, as you will see when you abide by them.
 
-Each room or channels' purpose has been defined--by the channel creator, and so please use the channels accordingly. If you post or use any channel wrongly, the message will be deleted and the individual maybe suspended.
+Each room or channels' purpose has been defined--by the channel creator, and so please use the channels accordingly. If you post or use any channel wrongly, the message will be deleted and the individual maybe suspended. 
+
+Below are a list of some of the channels, groups and tribes in our Slack community. For a full list, check [here](https://slack-files.com/T08K70NPN-F6JVBDZNH-7e45eff6d2)
 
 | Channel Name                                                                                 | Channel Purpose                                                                                                                                                                                                      |
 |----------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

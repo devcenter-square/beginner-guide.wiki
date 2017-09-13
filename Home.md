@@ -4,7 +4,14 @@ This is a set of guidelines, arranged to help anyone better understand, how to b
 
 Square by Devcenter is all about creating a community of like-minded individuals and pushing innovation through collaboration on world class projects. These projects are both open source and sponsored projects and are built and maintained by the community for the community. [Devcenter](https://devcenter.co) is not liable for any downtime or breakage that results in the use of any of these projects.
 
-The community usually talks about the projects, discuss problems and all things development and design on Slack, you are welcome to [request an invite](https://devcenter-square-slack.herokuapp.com) to join us on Slack. 
+### What happens in the community:
+* Discussions about the projects, 
+* Members helping other members with development and design problems,
+* Members sharing helpful links and discussion on software development and design, 
+* Monthly chat sessions on various topics on software development and design, 
+* And lots more.
+
+You are welcome to [request an invite](https://devcenter-square-slack.herokuapp.com) to join us on Slack. 
 
 Before you join please read the guidelines below.
 

@@ -15,6 +15,11 @@ _We are creating a guide for people who want to learn how to code_
 
 [Docs](https://docs.google.com/spreadsheets/d/15KrBUoqomYHbMs353HKTB5XQ58U3Jm4A9EbXhN3kaNI/edit?usp=sharing) - [Repo](https://github.com/devcenter-square/coding101) - To Dos
 
+## College Portal (_under development_) | _Javascript(?)_
+_We are creating an open source portal for colleges (universities, polytechnics, etc), to be used by students and staff for managing their academic activities_
+
+[Docs](https://github.com/mykeels/college-portal/blob/master/README.md) - [Repo](https://github.com/mykeels/college-portal) - [Data Diagram](https://github.com/mykeels/college-portal/tree/master/data) - [Slack Channel (#os-open-uni-portal)](https://devcenter-square.slack.com/messages/C7JLMAZN2)
+
 ## Disease Info API (_beta release_) | _Ruby on Rails_
 _We created a scrapper app to get information about diseases from Health Organizations - WHO, CDC et al._
 
